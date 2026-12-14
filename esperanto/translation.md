@@ -94,7 +94,7 @@ Consolidated glossary, sorted alphabetically and grouped by base name.
 | `Abrahamo`      | Abraham                   | consonant `m` + `-o` male (2.2)                                                                        |
 | `Abramo`        | Abram                     | consonant `m` + `-o` (2.2)                                                                             |
 | `Aĥabo`         | Ahab                      | `ĥ` = /x/ (Hebrew ḥet), `b` + `-o` (2.2)                                                               |
-| `Arono`         | Aaron                     | `n` + `-o` (2.2)                                                                                       |
+| `Aarono`        | Aaron                     | `n` + `-o` (2.2)                                                                                       |
 | `Asirio`        | Assyria                   | Latin `-ia` -> `-io` (rule 4)                                                                          |
 | `Baalo`         | Baal                      | `l` + `-o` (2.2); both vowels of Hebrew `Baʿal` are retained                                           |
 | `Babelo`        | Babel (Hebrew city)       | `l` + `-o` simple toponym (rule 4)                                                                     |
